@@ -1,2 +1,28 @@
-# echo
-A custom NFC cloner PCB!
+<h1 align="center">
+  Echo
+</h1>
+<p align="center">
+  An NFC cloning PCB!
+</p>
+
+<div align="center">
+  <img width="885" height="459" alt="image" src="https://github.com/user-attachments/assets/db94053f-3991-4578-b5ca-0538afa5b7e7" />
+</div>
+
+<br>
+
+## About Git USB Hub
+Echo is a (sort of) small NFC cloner, designed to be able to mimic almost any unprotected card.
+
+Features:
+- OLED Display + Pushbuttons 
+- SD Card Slot (to save data)
+- Chargeable Battery
+
+It is easy to re-use the main module, the RC522, as it accepts a header rather than an on-board IC.
+
+## Repository Structure
+- `pcb`: PCB files
+
+## License
+This project is licensed under the _insert license_ - see the [LICENSE](LICENSE) file for details.
