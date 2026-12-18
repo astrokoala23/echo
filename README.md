@@ -11,7 +11,7 @@
 
 <br>
 
-## About Git USB Hub
+## About Echo
 Echo is a (sort of) small NFC cloner, designed to be able to mimic almost any unprotected card.
 
 Features:
