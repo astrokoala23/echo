@@ -23,6 +23,7 @@ It is easy to re-use the main module, the RC522, as it accepts a header rather t
 
 ## Repository Structure
 - `pcb`: PCB files
+- [BOM.csv](BOM.csv): Bill of Materials
 
 ## License
-This project is licensed under the _insert license_ - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the **CERN-OHL-P-2.0** license - see the [LICENSE](LICENSE) file for details.
