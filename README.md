@@ -23,6 +23,7 @@ It is easy to re-use the main module, the RC522, as it accepts a header rather t
 
 ## Repository Structure
 - `pcb`: PCB files
+- `gerber`: Gerber files
 - [BOM.csv](BOM.csv): Bill of Materials
 
 ## License
